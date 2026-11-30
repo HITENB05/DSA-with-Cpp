@@ -17,15 +17,17 @@ int main() {
 
     print(arr);
 
-    // Bubble Sort
+
     for(int i = 0; i < n-1; i++) {
         for(int j = 0; j < n-i-1; j++) {
-
+            int swaps =0;
             if(arr[j] > arr[j+1]) {
-                int temp = arr[j];
-                arr[j] = arr[j+1];
-                arr[j+1] = temp;
+                swap(arr[i],arr[i+1]);
+                swaps++;
             }
+        }
+        if (swaps == 0){
+            break;
         }
     }
 
